@@ -1,0 +1,17 @@
+INFORME DE SEGURIDAD
+Umbral: 15 o más intentos fallidos
+IPs sospechosas: 11
+
+165.71.109.230: 33 intentos — sin acceso aceptado registrado
+248.55.220.57: 31 intentos — sin acceso aceptado registrado
+69.167.105.132: 30 intentos — sin acceso aceptado registrado
+42.219.147.200: 29 intentos — sin acceso aceptado registrado
+197.175.3.122: 29 intentos — sin acceso aceptado registrado
+79.183.248.182: 27 intentos — sin acceso aceptado registrado
+234.34.166.45: 23 intentos — sin acceso aceptado registrado
+166.58.174.53: 21 intentos — sin acceso aceptado registrado
+97.219.90.118: 20 intentos — sin acceso aceptado registrado
+65.156.207.242: 19 intentos — sin acceso aceptado registrado
+6.222.200.248: 18 intentos — sin acceso aceptado registrado
+
+IPs sospechosas con acceso aceptado: 0
