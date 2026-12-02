@@ -1,0 +1,641 @@
+INFO: [SIMULACIÓN] movería backup_089.iso -> comprimidos/
+INFO: [SIMULACIÓN] movería backup_156.mp3 -> audio/
+INFO: [SIMULACIÓN] movería backup_160.mp4 -> video/
+INFO: [SIMULACIÓN] movería backup_266.mp4 -> video/
+INFO: [SIMULACIÓN] movería backup_349.exe -> instaladores/
+INFO: [SIMULACIÓN] movería backup_477.zip -> comprimidos/
+INFO: [SIMULACIÓN] movería backup_486.pdf -> documentos/
+INFO: [SIMULACIÓN] movería backup_625.zip -> comprimidos/
+INFO: [SIMULACIÓN] movería backup_629.pdf -> documentos/
+INFO: [SIMULACIÓN] movería backup_699.mp4 -> video/
+INFO: [SIMULACIÓN] movería backup_971.docx -> documentos/
+INFO: [SIMULACIÓN] movería cancion_071.csv -> datos/
+INFO: [SIMULACIÓN] movería cancion_292.exe -> instaladores/
+INFO: [SIMULACIÓN] movería cancion_295.zip -> comprimidos/
+INFO: [SIMULACIÓN] movería cancion_364.docx -> documentos/
+INFO: [SIMULACIÓN] movería cancion_371.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería cancion_478.mp3 -> audio/
+INFO: [SIMULACIÓN] movería cancion_650.png -> imagenes/
+INFO: [SIMULACIÓN] movería cancion_679.zip -> comprimidos/
+INFO: [SIMULACIÓN] movería cancion_697.mp4 -> video/
+INFO: [SIMULACIÓN] movería cancion_796.docx -> documentos/
+INFO: [SIMULACIÓN] movería cancion_849.exe -> instaladores/
+INFO: [SIMULACIÓN] movería cancion_897.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería captura_069.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería captura_105.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería captura_196.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería captura_346.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería captura_531.mp3 -> audio/
+INFO: [SIMULACIÓN] movería captura_546.mp4 -> video/
+INFO: [SIMULACIÓN] movería captura_629.png -> imagenes/
+INFO: [SIMULACIÓN] movería captura_826.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería captura_846.csv -> datos/
+INFO: [SIMULACIÓN] movería factura_063.exe -> instaladores/
+INFO: [SIMULACIÓN] movería factura_171.mp3 -> audio/
+INFO: [SIMULACIÓN] movería factura_181.docx -> documentos/
+INFO: [SIMULACIÓN] movería factura_247.pdf -> documentos/
+INFO: [SIMULACIÓN] movería factura_506.pdf -> documentos/
+INFO: [SIMULACIÓN] movería factura_525.png -> imagenes/
+INFO: [SIMULACIÓN] movería factura_561.exe -> instaladores/
+INFO: [SIMULACIÓN] movería factura_585.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería factura_589.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería factura_713.csv -> datos/
+INFO: [SIMULACIÓN] movería factura_905.mp4 -> video/
+INFO: [SIMULACIÓN] movería factura_932.png -> imagenes/
+INFO: [SIMULACIÓN] movería factura_971.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería foto_vacaciones_022.pdf -> documentos/
+INFO: [SIMULACIÓN] movería foto_vacaciones_063.exe -> instaladores/
+INFO: [SIMULACIÓN] movería foto_vacaciones_113.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería foto_vacaciones_145.mp3 -> audio/
+INFO: [SIMULACIÓN] movería foto_vacaciones_175.docx -> documentos/
+INFO: [SIMULACIÓN] movería foto_vacaciones_445.iso -> comprimidos/
+INFO: [SIMULACIÓN] movería foto_vacaciones_550.pdf -> documentos/
+INFO: [SIMULACIÓN] movería foto_vacaciones_605.mp3 -> audio/
+INFO: [SIMULACIÓN] movería foto_vacaciones_708.csv -> datos/
+INFO: [SIMULACIÓN] movería foto_vacaciones_716.iso -> comprimidos/
+INFO: [SIMULACIÓN] movería informe_089.png -> imagenes/
+INFO: [SIMULACIÓN] movería informe_105.pdf -> documentos/
+INFO: [SIMULACIÓN] movería informe_150.png -> imagenes/
+INFO: [SIMULACIÓN] movería informe_258.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería informe_468.csv -> datos/
+INFO: [SIMULACIÓN] movería informe_491.txt -> documentos/
+INFO: [SIMULACIÓN] movería informe_571.csv -> datos/
+INFO: [SIMULACIÓN] movería informe_795.iso -> comprimidos/
+INFO: [SIMULACIÓN] movería informe_932.mp4 -> video/
+INFO: [SIMULACIÓN] movería informe_986.txt -> documentos/
+INFO: [SIMULACIÓN] movería instalador_062.zip -> comprimidos/
+INFO: [SIMULACIÓN] movería instalador_187.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería instalador_407.pdf -> documentos/
+INFO: [SIMULACIÓN] movería instalador_486.txt -> documentos/
+INFO: [SIMULACIÓN] movería instalador_509.zip -> comprimidos/
+INFO: [SIMULACIÓN] movería instalador_655.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería instalador_671.txt -> documentos/
+INFO: [SIMULACIÓN] movería instalador_831.iso -> comprimidos/
+INFO: [SIMULACIÓN] movería instalador_922.zip -> comprimidos/
+INFO: [SIMULACIÓN] movería logo_030.pdf -> documentos/
+INFO: [SIMULACIÓN] movería logo_124.mp4 -> video/
+INFO: [SIMULACIÓN] movería logo_351.exe -> instaladores/
+INFO: [SIMULACIÓN] movería logo_358.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería logo_406.mp3 -> audio/
+INFO: [SIMULACIÓN] movería logo_426.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería logo_620.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería logo_666.pdf -> documentos/
+INFO: [SIMULACIÓN] movería logo_769.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería logo_957.docx -> documentos/
+INFO: [SIMULACIÓN] movería logo_970.pdf -> documentos/
+INFO: [SIMULACIÓN] movería manual_088.docx -> documentos/
+INFO: [SIMULACIÓN] movería manual_133.exe -> instaladores/
+INFO: [SIMULACIÓN] movería manual_430.docx -> documentos/
+INFO: [SIMULACIÓN] movería manual_484.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería manual_486.exe -> instaladores/
+INFO: [SIMULACIÓN] movería manual_663.zip -> comprimidos/
+INFO: [SIMULACIÓN] movería notas_050.pdf -> documentos/
+INFO: [SIMULACIÓN] movería notas_087.csv -> datos/
+INFO: [SIMULACIÓN] movería notas_150.zip -> comprimidos/
+INFO: [SIMULACIÓN] movería notas_186.pdf -> documentos/
+INFO: [SIMULACIÓN] movería notas_239.pdf -> documentos/
+INFO: [SIMULACIÓN] movería notas_259.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería notas_356.pdf -> documentos/
+INFO: [SIMULACIÓN] movería notas_597.pdf -> documentos/
+INFO: [SIMULACIÓN] movería notas_818.mp4 -> video/
+INFO: [SIMULACIÓN] movería presupuesto_061.csv -> datos/
+INFO: [SIMULACIÓN] movería presupuesto_401.csv -> datos/
+INFO: [SIMULACIÓN] movería presupuesto_409.png -> imagenes/
+INFO: [SIMULACIÓN] movería presupuesto_758.iso -> comprimidos/
+INFO: [SIMULACIÓN] movería presupuesto_885.mp4 -> video/
+INFO: [SIMULACIÓN] movería presupuesto_981.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería video_tutorial_024.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería video_tutorial_097.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería video_tutorial_134.mp4 -> video/
+INFO: [SIMULACIÓN] movería video_tutorial_247.iso -> comprimidos/
+INFO: [SIMULACIÓN] movería video_tutorial_285.docx -> documentos/
+INFO: [SIMULACIÓN] movería video_tutorial_306.txt -> documentos/
+INFO: [SIMULACIÓN] movería video_tutorial_338.txt -> documentos/
+INFO: [SIMULACIÓN] movería video_tutorial_371.docx -> documentos/
+INFO: [SIMULACIÓN] movería video_tutorial_376.docx -> documentos/
+INFO: [SIMULACIÓN] movería video_tutorial_431.csv -> datos/
+INFO: [SIMULACIÓN] movería video_tutorial_495.iso -> comprimidos/
+INFO: [SIMULACIÓN] movería video_tutorial_523.pdf -> documentos/
+INFO: [SIMULACIÓN] movería video_tutorial_587.iso -> comprimidos/
+INFO: [SIMULACIÓN] movería video_tutorial_937.pdf -> documentos/
+INFO: Total ficheros procesados: 120
+INFO: Movido backup_089.iso -> comprimidos/
+INFO: Movido backup_156.mp3 -> audio/
+INFO: Movido backup_160.mp4 -> video/
+INFO: Movido backup_266.mp4 -> video/
+INFO: Movido backup_349.exe -> instaladores/
+INFO: Movido backup_477.zip -> comprimidos/
+INFO: Movido backup_486.pdf -> documentos/
+INFO: Movido backup_625.zip -> comprimidos/
+INFO: Movido backup_629.pdf -> documentos/
+INFO: Movido backup_699.mp4 -> video/
+INFO: Movido backup_971.docx -> documentos/
+INFO: Movido cancion_071.csv -> datos/
+INFO: Movido cancion_292.exe -> instaladores/
+INFO: Movido cancion_295.zip -> comprimidos/
+INFO: Movido cancion_364.docx -> documentos/
+INFO: Movido cancion_371.jpg -> imagenes/
+INFO: Movido cancion_478.mp3 -> audio/
+INFO: Movido cancion_650.png -> imagenes/
+INFO: Movido cancion_679.zip -> comprimidos/
+INFO: Movido cancion_697.mp4 -> video/
+INFO: Movido cancion_796.docx -> documentos/
+INFO: Movido cancion_849.exe -> instaladores/
+INFO: Movido cancion_897.jpg -> imagenes/
+INFO: Movido captura_069.xlsx -> documentos/
+INFO: Movido captura_105.xlsx -> documentos/
+INFO: Movido captura_196.jpg -> imagenes/
+INFO: Movido captura_346.xlsx -> documentos/
+INFO: Movido captura_531.mp3 -> audio/
+INFO: Movido captura_546.mp4 -> video/
+INFO: Movido captura_629.png -> imagenes/
+INFO: Movido captura_826.xlsx -> documentos/
+INFO: Movido captura_846.csv -> datos/
+INFO: Movido factura_063.exe -> instaladores/
+INFO: Movido factura_171.mp3 -> audio/
+INFO: Movido factura_181.docx -> documentos/
+INFO: Movido factura_247.pdf -> documentos/
+INFO: Movido factura_506.pdf -> documentos/
+INFO: Movido factura_525.png -> imagenes/
+INFO: Movido factura_561.exe -> instaladores/
+INFO: Movido factura_585.jpg -> imagenes/
+INFO: Movido factura_589.jpg -> imagenes/
+INFO: Movido factura_713.csv -> datos/
+INFO: Movido factura_905.mp4 -> video/
+INFO: Movido factura_932.png -> imagenes/
+INFO: Movido factura_971.xlsx -> documentos/
+INFO: Movido foto_vacaciones_022.pdf -> documentos/
+INFO: Movido foto_vacaciones_063.exe -> instaladores/
+INFO: Movido foto_vacaciones_113.jpg -> imagenes/
+INFO: Movido foto_vacaciones_145.mp3 -> audio/
+INFO: Movido foto_vacaciones_175.docx -> documentos/
+INFO: Movido foto_vacaciones_445.iso -> comprimidos/
+INFO: Movido foto_vacaciones_550.pdf -> documentos/
+INFO: Movido foto_vacaciones_605.mp3 -> audio/
+INFO: Movido foto_vacaciones_708.csv -> datos/
+INFO: Movido foto_vacaciones_716.iso -> comprimidos/
+INFO: Movido informe_089.png -> imagenes/
+INFO: Movido informe_105.pdf -> documentos/
+INFO: Movido informe_150.png -> imagenes/
+INFO: Movido informe_258.xlsx -> documentos/
+INFO: Movido informe_468.csv -> datos/
+INFO: Movido informe_491.txt -> documentos/
+INFO: Movido informe_571.csv -> datos/
+INFO: Movido informe_795.iso -> comprimidos/
+INFO: Movido informe_932.mp4 -> video/
+INFO: Movido informe_986.txt -> documentos/
+INFO: Movido instalador_062.zip -> comprimidos/
+INFO: Movido instalador_187.jpg -> imagenes/
+INFO: Movido instalador_407.pdf -> documentos/
+INFO: Movido instalador_486.txt -> documentos/
+INFO: Movido instalador_509.zip -> comprimidos/
+INFO: Movido instalador_655.xlsx -> documentos/
+INFO: Movido instalador_671.txt -> documentos/
+INFO: Movido instalador_831.iso -> comprimidos/
+INFO: Movido instalador_922.zip -> comprimidos/
+INFO: Movido logo_030.pdf -> documentos/
+INFO: Movido logo_124.mp4 -> video/
+INFO: Movido logo_351.exe -> instaladores/
+INFO: Movido logo_358.jpg -> imagenes/
+INFO: Movido logo_406.mp3 -> audio/
+INFO: Movido logo_426.jpg -> imagenes/
+INFO: Movido logo_620.jpg -> imagenes/
+INFO: Movido logo_666.pdf -> documentos/
+INFO: Movido logo_769.xlsx -> documentos/
+INFO: Movido logo_957.docx -> documentos/
+INFO: Movido logo_970.pdf -> documentos/
+INFO: Movido manual_088.docx -> documentos/
+INFO: Movido manual_133.exe -> instaladores/
+INFO: Movido manual_430.docx -> documentos/
+INFO: Movido manual_484.jpg -> imagenes/
+INFO: Movido manual_486.exe -> instaladores/
+INFO: Movido manual_663.zip -> comprimidos/
+INFO: Movido notas_050.pdf -> documentos/
+INFO: Movido notas_087.csv -> datos/
+INFO: Movido notas_150.zip -> comprimidos/
+INFO: Movido notas_186.pdf -> documentos/
+INFO: Movido notas_239.pdf -> documentos/
+INFO: Movido notas_259.jpg -> imagenes/
+INFO: Movido notas_356.pdf -> documentos/
+INFO: Movido notas_597.pdf -> documentos/
+INFO: Movido notas_818.mp4 -> video/
+INFO: Movido presupuesto_061.csv -> datos/
+INFO: Movido presupuesto_401.csv -> datos/
+INFO: Movido presupuesto_409.png -> imagenes/
+INFO: Movido presupuesto_758.iso -> comprimidos/
+INFO: Movido presupuesto_885.mp4 -> video/
+INFO: Movido presupuesto_981.xlsx -> documentos/
+INFO: Movido video_tutorial_024.xlsx -> documentos/
+INFO: Movido video_tutorial_097.jpg -> imagenes/
+INFO: Movido video_tutorial_134.mp4 -> video/
+INFO: Movido video_tutorial_247.iso -> comprimidos/
+INFO: Movido video_tutorial_285.docx -> documentos/
+INFO: Movido video_tutorial_306.txt -> documentos/
+INFO: Movido video_tutorial_338.txt -> documentos/
+INFO: Movido video_tutorial_371.docx -> documentos/
+INFO: Movido video_tutorial_376.docx -> documentos/
+INFO: Movido video_tutorial_431.csv -> datos/
+INFO: Movido video_tutorial_495.iso -> comprimidos/
+INFO: Movido video_tutorial_523.pdf -> documentos/
+INFO: Movido video_tutorial_587.iso -> comprimidos/
+INFO: Movido video_tutorial_937.pdf -> documentos/
+INFO: Total ficheros procesados: 120
+INFO: Total ficheros procesados: 0
+INFO: [SIMULACIÓN] borraría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/backup_349.exe
+INFO: [SIMULACIÓN] borraría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/cancion_292.exe
+INFO: [SIMULACIÓN] borraría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/cancion_849.exe
+INFO: [SIMULACIÓN] borraría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/factura_063.exe
+INFO: [SIMULACIÓN] borraría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/factura_561.exe
+INFO: [SIMULACIÓN] borraría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/foto_vacaciones_063.exe
+INFO: [SIMULACIÓN] borraría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/logo_351.exe
+INFO: [SIMULACIÓN] borraría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/manual_133.exe
+INFO: [SIMULACIÓN] borraría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/manual_486.exe
+INFO: Total instaladores procesados: 9
+INFO: [SIMULACIÓN] comprimiría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas -> /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas.zip
+WARNING: Omitido backup_089.iso: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/comprimidos/backup_089.iso
+WARNING: Omitido backup_156.mp3: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/audio/backup_156.mp3
+WARNING: Omitido backup_160.mp4: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/video/backup_160.mp4
+WARNING: Omitido backup_266.mp4: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/video/backup_266.mp4
+WARNING: Omitido backup_349.exe: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/backup_349.exe
+WARNING: Omitido backup_477.zip: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/comprimidos/backup_477.zip
+WARNING: Omitido backup_486.pdf: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/backup_486.pdf
+WARNING: Omitido backup_625.zip: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/comprimidos/backup_625.zip
+WARNING: Omitido backup_629.pdf: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/backup_629.pdf
+WARNING: Omitido backup_699.mp4: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/video/backup_699.mp4
+WARNING: Omitido backup_971.docx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/backup_971.docx
+WARNING: Omitido cancion_071.csv: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/datos/cancion_071.csv
+WARNING: Omitido cancion_292.exe: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/cancion_292.exe
+WARNING: Omitido cancion_295.zip: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/comprimidos/cancion_295.zip
+WARNING: Omitido cancion_364.docx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/cancion_364.docx
+WARNING: Omitido cancion_371.jpg: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/cancion_371.jpg
+WARNING: Omitido cancion_478.mp3: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/audio/cancion_478.mp3
+WARNING: Omitido cancion_650.png: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/cancion_650.png
+WARNING: Omitido cancion_679.zip: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/comprimidos/cancion_679.zip
+WARNING: Omitido cancion_697.mp4: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/video/cancion_697.mp4
+WARNING: Omitido cancion_796.docx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/cancion_796.docx
+WARNING: Omitido cancion_849.exe: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/cancion_849.exe
+WARNING: Omitido cancion_897.jpg: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/cancion_897.jpg
+WARNING: Omitido captura_069.xlsx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/captura_069.xlsx
+WARNING: Omitido captura_105.xlsx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/captura_105.xlsx
+WARNING: Omitido captura_196.jpg: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/captura_196.jpg
+WARNING: Omitido captura_346.xlsx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/captura_346.xlsx
+WARNING: Omitido captura_531.mp3: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/audio/captura_531.mp3
+WARNING: Omitido captura_546.mp4: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/video/captura_546.mp4
+WARNING: Omitido captura_629.png: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/captura_629.png
+WARNING: Omitido captura_826.xlsx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/captura_826.xlsx
+WARNING: Omitido captura_846.csv: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/datos/captura_846.csv
+WARNING: Omitido factura_063.exe: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/factura_063.exe
+WARNING: Omitido factura_171.mp3: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/audio/factura_171.mp3
+WARNING: Omitido factura_181.docx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/factura_181.docx
+WARNING: Omitido factura_247.pdf: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/factura_247.pdf
+WARNING: Omitido factura_506.pdf: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/factura_506.pdf
+WARNING: Omitido factura_525.png: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/factura_525.png
+WARNING: Omitido factura_561.exe: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/factura_561.exe
+WARNING: Omitido factura_585.jpg: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/factura_585.jpg
+WARNING: Omitido factura_589.jpg: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/factura_589.jpg
+WARNING: Omitido factura_713.csv: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/datos/factura_713.csv
+WARNING: Omitido factura_905.mp4: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/video/factura_905.mp4
+WARNING: Omitido factura_932.png: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/factura_932.png
+WARNING: Omitido factura_971.xlsx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/factura_971.xlsx
+WARNING: Omitido foto_vacaciones_022.pdf: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/foto_vacaciones_022.pdf
+WARNING: Omitido foto_vacaciones_063.exe: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/foto_vacaciones_063.exe
+WARNING: Omitido foto_vacaciones_113.jpg: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/foto_vacaciones_113.jpg
+WARNING: Omitido foto_vacaciones_145.mp3: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/audio/foto_vacaciones_145.mp3
+WARNING: Omitido foto_vacaciones_175.docx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/foto_vacaciones_175.docx
+WARNING: Omitido foto_vacaciones_445.iso: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/comprimidos/foto_vacaciones_445.iso
+WARNING: Omitido foto_vacaciones_550.pdf: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/foto_vacaciones_550.pdf
+WARNING: Omitido foto_vacaciones_605.mp3: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/audio/foto_vacaciones_605.mp3
+WARNING: Omitido foto_vacaciones_708.csv: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/datos/foto_vacaciones_708.csv
+WARNING: Omitido foto_vacaciones_716.iso: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/comprimidos/foto_vacaciones_716.iso
+WARNING: Omitido informe_089.png: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/informe_089.png
+WARNING: Omitido informe_105.pdf: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/informe_105.pdf
+WARNING: Omitido informe_150.png: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/informe_150.png
+WARNING: Omitido informe_258.xlsx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/informe_258.xlsx
+WARNING: Omitido informe_468.csv: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/datos/informe_468.csv
+WARNING: Omitido informe_491.txt: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/informe_491.txt
+WARNING: Omitido informe_571.csv: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/datos/informe_571.csv
+WARNING: Omitido informe_795.iso: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/comprimidos/informe_795.iso
+WARNING: Omitido informe_932.mp4: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/video/informe_932.mp4
+WARNING: Omitido informe_986.txt: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/informe_986.txt
+WARNING: Omitido instalador_062.zip: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/comprimidos/instalador_062.zip
+WARNING: Omitido instalador_187.jpg: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/instalador_187.jpg
+WARNING: Omitido instalador_407.pdf: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/instalador_407.pdf
+WARNING: Omitido instalador_486.txt: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/instalador_486.txt
+WARNING: Omitido instalador_509.zip: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/comprimidos/instalador_509.zip
+WARNING: Omitido instalador_655.xlsx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/instalador_655.xlsx
+WARNING: Omitido instalador_671.txt: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/instalador_671.txt
+WARNING: Omitido instalador_831.iso: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/comprimidos/instalador_831.iso
+WARNING: Omitido instalador_922.zip: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/comprimidos/instalador_922.zip
+WARNING: Omitido logo_030.pdf: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/logo_030.pdf
+WARNING: Omitido logo_124.mp4: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/video/logo_124.mp4
+WARNING: Omitido logo_351.exe: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/logo_351.exe
+WARNING: Omitido logo_358.jpg: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/logo_358.jpg
+WARNING: Omitido logo_406.mp3: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/audio/logo_406.mp3
+WARNING: Omitido logo_426.jpg: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/logo_426.jpg
+WARNING: Omitido logo_620.jpg: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/logo_620.jpg
+WARNING: Omitido logo_666.pdf: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/logo_666.pdf
+WARNING: Omitido logo_769.xlsx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/logo_769.xlsx
+WARNING: Omitido logo_957.docx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/logo_957.docx
+WARNING: Omitido logo_970.pdf: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/logo_970.pdf
+WARNING: Omitido manual_088.docx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/manual_088.docx
+WARNING: Omitido manual_133.exe: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/manual_133.exe
+WARNING: Omitido manual_430.docx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/manual_430.docx
+WARNING: Omitido manual_484.jpg: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/manual_484.jpg
+WARNING: Omitido manual_486.exe: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/manual_486.exe
+WARNING: Omitido manual_663.zip: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/comprimidos/manual_663.zip
+WARNING: Omitido notas_050.pdf: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/notas_050.pdf
+WARNING: Omitido notas_087.csv: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/datos/notas_087.csv
+WARNING: Omitido notas_150.zip: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/comprimidos/notas_150.zip
+WARNING: Omitido notas_186.pdf: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/notas_186.pdf
+WARNING: Omitido notas_239.pdf: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/notas_239.pdf
+WARNING: Omitido notas_259.jpg: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/notas_259.jpg
+WARNING: Omitido notas_356.pdf: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/notas_356.pdf
+WARNING: Omitido notas_597.pdf: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/notas_597.pdf
+WARNING: Omitido notas_818.mp4: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/video/notas_818.mp4
+WARNING: Omitido presupuesto_061.csv: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/datos/presupuesto_061.csv
+WARNING: Omitido presupuesto_401.csv: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/datos/presupuesto_401.csv
+WARNING: Omitido presupuesto_409.png: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/presupuesto_409.png
+WARNING: Omitido presupuesto_758.iso: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/comprimidos/presupuesto_758.iso
+WARNING: Omitido presupuesto_885.mp4: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/video/presupuesto_885.mp4
+WARNING: Omitido presupuesto_981.xlsx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/presupuesto_981.xlsx
+WARNING: Omitido video_tutorial_024.xlsx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/video_tutorial_024.xlsx
+WARNING: Omitido video_tutorial_097.jpg: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/imagenes/video_tutorial_097.jpg
+WARNING: Omitido video_tutorial_134.mp4: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/video/video_tutorial_134.mp4
+WARNING: Omitido video_tutorial_247.iso: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/comprimidos/video_tutorial_247.iso
+WARNING: Omitido video_tutorial_285.docx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/video_tutorial_285.docx
+WARNING: Omitido video_tutorial_306.txt: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/video_tutorial_306.txt
+WARNING: Omitido video_tutorial_338.txt: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/video_tutorial_338.txt
+WARNING: Omitido video_tutorial_371.docx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/video_tutorial_371.docx
+WARNING: Omitido video_tutorial_376.docx: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/video_tutorial_376.docx
+WARNING: Omitido video_tutorial_431.csv: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/datos/video_tutorial_431.csv
+WARNING: Omitido video_tutorial_495.iso: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/comprimidos/video_tutorial_495.iso
+WARNING: Omitido video_tutorial_523.pdf: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/video_tutorial_523.pdf
+WARNING: Omitido video_tutorial_587.iso: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/comprimidos/video_tutorial_587.iso
+WARNING: Omitido video_tutorial_937.pdf: ya existe /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/documentos/video_tutorial_937.pdf
+INFO: Total ficheros procesados: 0
+INFO: [SIMULACIÓN] borraría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/backup_349.exe
+INFO: [SIMULACIÓN] borraría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/cancion_292.exe
+INFO: [SIMULACIÓN] borraría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/cancion_849.exe
+INFO: [SIMULACIÓN] borraría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/factura_063.exe
+INFO: [SIMULACIÓN] borraría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/factura_561.exe
+INFO: [SIMULACIÓN] borraría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/foto_vacaciones_063.exe
+INFO: [SIMULACIÓN] borraría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/logo_351.exe
+INFO: [SIMULACIÓN] borraría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/manual_133.exe
+INFO: [SIMULACIÓN] borraría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/manual_486.exe
+INFO: Total instaladores procesados: 9
+INFO: [SIMULACIÓN] comprimiría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas -> /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas.zip
+INFO: [SIMULACIÓN] movería backup_089.iso -> comprimidos/
+INFO: [SIMULACIÓN] movería backup_156.mp3 -> audio/
+INFO: [SIMULACIÓN] movería backup_160.mp4 -> video/
+INFO: [SIMULACIÓN] movería backup_266.mp4 -> video/
+INFO: [SIMULACIÓN] movería backup_349.exe -> instaladores/
+INFO: [SIMULACIÓN] movería backup_477.zip -> comprimidos/
+INFO: [SIMULACIÓN] movería backup_486.pdf -> documentos/
+INFO: [SIMULACIÓN] movería backup_625.zip -> comprimidos/
+INFO: [SIMULACIÓN] movería backup_629.pdf -> documentos/
+INFO: [SIMULACIÓN] movería backup_699.mp4 -> video/
+INFO: [SIMULACIÓN] movería backup_971.docx -> documentos/
+INFO: [SIMULACIÓN] movería cancion_071.csv -> datos/
+INFO: [SIMULACIÓN] movería cancion_292.exe -> instaladores/
+INFO: [SIMULACIÓN] movería cancion_295.zip -> comprimidos/
+INFO: [SIMULACIÓN] movería cancion_364.docx -> documentos/
+INFO: [SIMULACIÓN] movería cancion_371.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería cancion_478.mp3 -> audio/
+INFO: [SIMULACIÓN] movería cancion_650.png -> imagenes/
+INFO: [SIMULACIÓN] movería cancion_679.zip -> comprimidos/
+INFO: [SIMULACIÓN] movería cancion_697.mp4 -> video/
+INFO: [SIMULACIÓN] movería cancion_796.docx -> documentos/
+INFO: [SIMULACIÓN] movería cancion_849.exe -> instaladores/
+INFO: [SIMULACIÓN] movería cancion_897.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería captura_069.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería captura_105.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería captura_196.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería captura_346.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería captura_531.mp3 -> audio/
+INFO: [SIMULACIÓN] movería captura_546.mp4 -> video/
+INFO: [SIMULACIÓN] movería captura_629.png -> imagenes/
+INFO: [SIMULACIÓN] movería captura_826.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería captura_846.csv -> datos/
+INFO: [SIMULACIÓN] movería factura_063.exe -> instaladores/
+INFO: [SIMULACIÓN] movería factura_171.mp3 -> audio/
+INFO: [SIMULACIÓN] movería factura_181.docx -> documentos/
+INFO: [SIMULACIÓN] movería factura_247.pdf -> documentos/
+INFO: [SIMULACIÓN] movería factura_506.pdf -> documentos/
+INFO: [SIMULACIÓN] movería factura_525.png -> imagenes/
+INFO: [SIMULACIÓN] movería factura_561.exe -> instaladores/
+INFO: [SIMULACIÓN] movería factura_585.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería factura_589.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería factura_713.csv -> datos/
+INFO: [SIMULACIÓN] movería factura_905.mp4 -> video/
+INFO: [SIMULACIÓN] movería factura_932.png -> imagenes/
+INFO: [SIMULACIÓN] movería factura_971.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería foto_vacaciones_022.pdf -> documentos/
+INFO: [SIMULACIÓN] movería foto_vacaciones_063.exe -> instaladores/
+INFO: [SIMULACIÓN] movería foto_vacaciones_113.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería foto_vacaciones_145.mp3 -> audio/
+INFO: [SIMULACIÓN] movería foto_vacaciones_175.docx -> documentos/
+INFO: [SIMULACIÓN] movería foto_vacaciones_445.iso -> comprimidos/
+INFO: [SIMULACIÓN] movería foto_vacaciones_550.pdf -> documentos/
+INFO: [SIMULACIÓN] movería foto_vacaciones_605.mp3 -> audio/
+INFO: [SIMULACIÓN] movería foto_vacaciones_708.csv -> datos/
+INFO: [SIMULACIÓN] movería foto_vacaciones_716.iso -> comprimidos/
+INFO: [SIMULACIÓN] movería informe_089.png -> imagenes/
+INFO: [SIMULACIÓN] movería informe_105.pdf -> documentos/
+INFO: [SIMULACIÓN] movería informe_150.png -> imagenes/
+INFO: [SIMULACIÓN] movería informe_258.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería informe_468.csv -> datos/
+INFO: [SIMULACIÓN] movería informe_491.txt -> documentos/
+INFO: [SIMULACIÓN] movería informe_571.csv -> datos/
+INFO: [SIMULACIÓN] movería informe_795.iso -> comprimidos/
+INFO: [SIMULACIÓN] movería informe_932.mp4 -> video/
+INFO: [SIMULACIÓN] movería informe_986.txt -> documentos/
+INFO: [SIMULACIÓN] movería instalador_062.zip -> comprimidos/
+INFO: [SIMULACIÓN] movería instalador_187.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería instalador_407.pdf -> documentos/
+INFO: [SIMULACIÓN] movería instalador_486.txt -> documentos/
+INFO: [SIMULACIÓN] movería instalador_509.zip -> comprimidos/
+INFO: [SIMULACIÓN] movería instalador_655.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería instalador_671.txt -> documentos/
+INFO: [SIMULACIÓN] movería instalador_831.iso -> comprimidos/
+INFO: [SIMULACIÓN] movería instalador_922.zip -> comprimidos/
+INFO: [SIMULACIÓN] movería logo_030.pdf -> documentos/
+INFO: [SIMULACIÓN] movería logo_124.mp4 -> video/
+INFO: [SIMULACIÓN] movería logo_351.exe -> instaladores/
+INFO: [SIMULACIÓN] movería logo_358.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería logo_406.mp3 -> audio/
+INFO: [SIMULACIÓN] movería logo_426.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería logo_620.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería logo_666.pdf -> documentos/
+INFO: [SIMULACIÓN] movería logo_769.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería logo_957.docx -> documentos/
+INFO: [SIMULACIÓN] movería logo_970.pdf -> documentos/
+INFO: [SIMULACIÓN] movería manual_088.docx -> documentos/
+INFO: [SIMULACIÓN] movería manual_133.exe -> instaladores/
+INFO: [SIMULACIÓN] movería manual_430.docx -> documentos/
+INFO: [SIMULACIÓN] movería manual_484.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería manual_486.exe -> instaladores/
+INFO: [SIMULACIÓN] movería manual_663.zip -> comprimidos/
+INFO: [SIMULACIÓN] movería notas_050.pdf -> documentos/
+INFO: [SIMULACIÓN] movería notas_087.csv -> datos/
+INFO: [SIMULACIÓN] movería notas_150.zip -> comprimidos/
+INFO: [SIMULACIÓN] movería notas_186.pdf -> documentos/
+INFO: [SIMULACIÓN] movería notas_239.pdf -> documentos/
+INFO: [SIMULACIÓN] movería notas_259.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería notas_356.pdf -> documentos/
+INFO: [SIMULACIÓN] movería notas_597.pdf -> documentos/
+INFO: [SIMULACIÓN] movería notas_818.mp4 -> video/
+INFO: [SIMULACIÓN] movería presupuesto_061.csv -> datos/
+INFO: [SIMULACIÓN] movería presupuesto_401.csv -> datos/
+INFO: [SIMULACIÓN] movería presupuesto_409.png -> imagenes/
+INFO: [SIMULACIÓN] movería presupuesto_758.iso -> comprimidos/
+INFO: [SIMULACIÓN] movería presupuesto_885.mp4 -> video/
+INFO: [SIMULACIÓN] movería presupuesto_981.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería video_tutorial_024.xlsx -> documentos/
+INFO: [SIMULACIÓN] movería video_tutorial_097.jpg -> imagenes/
+INFO: [SIMULACIÓN] movería video_tutorial_134.mp4 -> video/
+INFO: [SIMULACIÓN] movería video_tutorial_247.iso -> comprimidos/
+INFO: [SIMULACIÓN] movería video_tutorial_285.docx -> documentos/
+INFO: [SIMULACIÓN] movería video_tutorial_306.txt -> documentos/
+INFO: [SIMULACIÓN] movería video_tutorial_338.txt -> documentos/
+INFO: [SIMULACIÓN] movería video_tutorial_371.docx -> documentos/
+INFO: [SIMULACIÓN] movería video_tutorial_376.docx -> documentos/
+INFO: [SIMULACIÓN] movería video_tutorial_431.csv -> datos/
+INFO: [SIMULACIÓN] movería video_tutorial_495.iso -> comprimidos/
+INFO: [SIMULACIÓN] movería video_tutorial_523.pdf -> documentos/
+INFO: [SIMULACIÓN] movería video_tutorial_587.iso -> comprimidos/
+INFO: [SIMULACIÓN] movería video_tutorial_937.pdf -> documentos/
+INFO: Total ficheros procesados: 120
+INFO: Total instaladores procesados: 0
+INFO: [SIMULACIÓN] comprimiría /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas -> /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas.zip
+INFO: Movido backup_089.iso -> comprimidos/
+INFO: Movido backup_156.mp3 -> audio/
+INFO: Movido backup_160.mp4 -> video/
+INFO: Movido backup_266.mp4 -> video/
+INFO: Movido backup_349.exe -> instaladores/
+INFO: Movido backup_477.zip -> comprimidos/
+INFO: Movido backup_486.pdf -> documentos/
+INFO: Movido backup_625.zip -> comprimidos/
+INFO: Movido backup_629.pdf -> documentos/
+INFO: Movido backup_699.mp4 -> video/
+INFO: Movido backup_971.docx -> documentos/
+INFO: Movido cancion_071.csv -> datos/
+INFO: Movido cancion_292.exe -> instaladores/
+INFO: Movido cancion_295.zip -> comprimidos/
+INFO: Movido cancion_364.docx -> documentos/
+INFO: Movido cancion_371.jpg -> imagenes/
+INFO: Movido cancion_478.mp3 -> audio/
+INFO: Movido cancion_650.png -> imagenes/
+INFO: Movido cancion_679.zip -> comprimidos/
+INFO: Movido cancion_697.mp4 -> video/
+INFO: Movido cancion_796.docx -> documentos/
+INFO: Movido cancion_849.exe -> instaladores/
+INFO: Movido cancion_897.jpg -> imagenes/
+INFO: Movido captura_069.xlsx -> documentos/
+INFO: Movido captura_105.xlsx -> documentos/
+INFO: Movido captura_196.jpg -> imagenes/
+INFO: Movido captura_346.xlsx -> documentos/
+INFO: Movido captura_531.mp3 -> audio/
+INFO: Movido captura_546.mp4 -> video/
+INFO: Movido captura_629.png -> imagenes/
+INFO: Movido captura_826.xlsx -> documentos/
+INFO: Movido captura_846.csv -> datos/
+INFO: Movido factura_063.exe -> instaladores/
+INFO: Movido factura_171.mp3 -> audio/
+INFO: Movido factura_181.docx -> documentos/
+INFO: Movido factura_247.pdf -> documentos/
+INFO: Movido factura_506.pdf -> documentos/
+INFO: Movido factura_525.png -> imagenes/
+INFO: Movido factura_561.exe -> instaladores/
+INFO: Movido factura_585.jpg -> imagenes/
+INFO: Movido factura_589.jpg -> imagenes/
+INFO: Movido factura_713.csv -> datos/
+INFO: Movido factura_905.mp4 -> video/
+INFO: Movido factura_932.png -> imagenes/
+INFO: Movido factura_971.xlsx -> documentos/
+INFO: Movido foto_vacaciones_022.pdf -> documentos/
+INFO: Movido foto_vacaciones_063.exe -> instaladores/
+INFO: Movido foto_vacaciones_113.jpg -> imagenes/
+INFO: Movido foto_vacaciones_145.mp3 -> audio/
+INFO: Movido foto_vacaciones_175.docx -> documentos/
+INFO: Movido foto_vacaciones_445.iso -> comprimidos/
+INFO: Movido foto_vacaciones_550.pdf -> documentos/
+INFO: Movido foto_vacaciones_605.mp3 -> audio/
+INFO: Movido foto_vacaciones_708.csv -> datos/
+INFO: Movido foto_vacaciones_716.iso -> comprimidos/
+INFO: Movido informe_089.png -> imagenes/
+INFO: Movido informe_105.pdf -> documentos/
+INFO: Movido informe_150.png -> imagenes/
+INFO: Movido informe_258.xlsx -> documentos/
+INFO: Movido informe_468.csv -> datos/
+INFO: Movido informe_491.txt -> documentos/
+INFO: Movido informe_571.csv -> datos/
+INFO: Movido informe_795.iso -> comprimidos/
+INFO: Movido informe_932.mp4 -> video/
+INFO: Movido informe_986.txt -> documentos/
+INFO: Movido instalador_062.zip -> comprimidos/
+INFO: Movido instalador_187.jpg -> imagenes/
+INFO: Movido instalador_407.pdf -> documentos/
+INFO: Movido instalador_486.txt -> documentos/
+INFO: Movido instalador_509.zip -> comprimidos/
+INFO: Movido instalador_655.xlsx -> documentos/
+INFO: Movido instalador_671.txt -> documentos/
+INFO: Movido instalador_831.iso -> comprimidos/
+INFO: Movido instalador_922.zip -> comprimidos/
+INFO: Movido logo_030.pdf -> documentos/
+INFO: Movido logo_124.mp4 -> video/
+INFO: Movido logo_351.exe -> instaladores/
+INFO: Movido logo_358.jpg -> imagenes/
+INFO: Movido logo_406.mp3 -> audio/
+INFO: Movido logo_426.jpg -> imagenes/
+INFO: Movido logo_620.jpg -> imagenes/
+INFO: Movido logo_666.pdf -> documentos/
+INFO: Movido logo_769.xlsx -> documentos/
+INFO: Movido logo_957.docx -> documentos/
+INFO: Movido logo_970.pdf -> documentos/
+INFO: Movido manual_088.docx -> documentos/
+INFO: Movido manual_133.exe -> instaladores/
+INFO: Movido manual_430.docx -> documentos/
+INFO: Movido manual_484.jpg -> imagenes/
+INFO: Movido manual_486.exe -> instaladores/
+INFO: Movido manual_663.zip -> comprimidos/
+INFO: Movido notas_050.pdf -> documentos/
+INFO: Movido notas_087.csv -> datos/
+INFO: Movido notas_150.zip -> comprimidos/
+INFO: Movido notas_186.pdf -> documentos/
+INFO: Movido notas_239.pdf -> documentos/
+INFO: Movido notas_259.jpg -> imagenes/
+INFO: Movido notas_356.pdf -> documentos/
+INFO: Movido notas_597.pdf -> documentos/
+INFO: Movido notas_818.mp4 -> video/
+INFO: Movido presupuesto_061.csv -> datos/
+INFO: Movido presupuesto_401.csv -> datos/
+INFO: Movido presupuesto_409.png -> imagenes/
+INFO: Movido presupuesto_758.iso -> comprimidos/
+INFO: Movido presupuesto_885.mp4 -> video/
+INFO: Movido presupuesto_981.xlsx -> documentos/
+INFO: Movido video_tutorial_024.xlsx -> documentos/
+INFO: Movido video_tutorial_097.jpg -> imagenes/
+INFO: Movido video_tutorial_134.mp4 -> video/
+INFO: Movido video_tutorial_247.iso -> comprimidos/
+INFO: Movido video_tutorial_285.docx -> documentos/
+INFO: Movido video_tutorial_306.txt -> documentos/
+INFO: Movido video_tutorial_338.txt -> documentos/
+INFO: Movido video_tutorial_371.docx -> documentos/
+INFO: Movido video_tutorial_376.docx -> documentos/
+INFO: Movido video_tutorial_431.csv -> datos/
+INFO: Movido video_tutorial_495.iso -> comprimidos/
+INFO: Movido video_tutorial_523.pdf -> documentos/
+INFO: Movido video_tutorial_587.iso -> comprimidos/
+INFO: Movido video_tutorial_937.pdf -> documentos/
+INFO: Total ficheros procesados: 120
+INFO: Borrado /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/backup_349.exe
+INFO: Borrado /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/cancion_292.exe
+INFO: Borrado /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/cancion_849.exe
+INFO: Borrado /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/factura_063.exe
+INFO: Borrado /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/factura_561.exe
+INFO: Borrado /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/foto_vacaciones_063.exe
+INFO: Borrado /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/logo_351.exe
+INFO: Borrado /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/manual_133.exe
+INFO: Borrado /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas/instaladores/manual_486.exe
+INFO: Total instaladores procesados: 9
+INFO: Comprimido en /Users/sgaldos/PROJECTS/python-lab/s14-procesamiento-de-carpetas/datos/descargas_organizadas.zip
